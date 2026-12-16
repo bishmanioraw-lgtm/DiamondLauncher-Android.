@@ -5,211 +5,164 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Diamond Launcher</title>
-
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#080d18;
+ color:white;
+ font-family:Arial,sans-serif;
 }
-
-body {
-  background: #10151d;
-  color: white;
-  font-family: Arial, sans-serif;
+header{
+ padding:20px;
+ background:#101b30;
+ border-bottom:1px solid #263b5c;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
 }
-
-header {
-  background: #080d14;
-  padding: 20px;
-  border-bottom: 2px solid #263747;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.logo{font-size:22px;font-weight:bold;color:#48aaff}
+.status{color:#54e6a0;font-size:12px}
+.container{max-width:650px;margin:auto;padding:20px}
+.hero{
+ background:linear-gradient(135deg,#102b55,#172d50,#101827);
+ padding:30px 20px;
+ border-radius:18px;
+ text-align:center;
+ border:1px solid #31558b;
+ margin-bottom:22px;
 }
-
-.logo {
-  color: #38c9ff;
-  font-size: 23px;
-  font-weight: bold;
+.hero h1{font-size:30px;color:#58baff}
+.hero p{color:#bdcce0;margin-top:10px}
+.card{
+ background:#111e32;
+ border:1px solid #263c5c;
+ border-radius:14px;
+ padding:20px;
+ margin-bottom:18px;
 }
-
-header span {
-  color: #9caaba;
-  font-size: 12px;
+h2{font-size:18px;margin-bottom:15px}
+label{display:block;color:#aebed4;margin:13px 0 8px}
+input,select{
+ width:100%;
+ padding:14px;
+ border-radius:9px;
+ border:1px solid #385477;
+ background:#080f1d;
+ color:white;
+ font-size:15px;
 }
-
-.container {
-  max-width: 700px;
-  margin: auto;
-  padding: 20px;
+button{
+ width:100%;
+ padding:15px;
+ border:0;
+ border-radius:10px;
+ background:#1689ee;
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+ margin-top:15px;
 }
-
-.hero {
-  background: linear-gradient(135deg,#12334b,#172332,#10151d);
-  padding: 30px 20px;
-  border-radius: 15px;
-  text-align: center;
-  margin-bottom: 20px;
-  border: 1px solid #28617d;
+button:active{opacity:.8}
+.launch{background:#13a875}
+.info{color:#9aabc3;font-size:13px;line-height:1.6}
+.feature{
+ padding:13px;
+ background:#0b1729;
+ border-radius:9px;
+ margin:8px 0;
 }
-
-.hero h1 {
-  font-size: 30px;
-  color: #42ceff;
-  margin-bottom: 10px;
-}
-
-.hero p {
-  color: #bdcbd8;
-}
-
-.card {
-  background: #1b2532;
-  padding: 20px;
-  border-radius: 12px;
-  margin-bottom: 18px;
-  border: 1px solid #34485c;
-}
-
-h2 {
-  font-size: 19px;
-  margin-bottom: 15px;
-}
-
-select {
-  width: 100%;
-  padding: 14px;
-  background: #101923;
-  color: white;
-  border: 1px solid #3a617a;
-  border-radius: 8px;
-  font-size: 15px;
-}
-
-button {
-  width: 100%;
-  padding: 16px;
-  background: #16a9e0;
-  color: white;
-  border: none;
-  border-radius: 9px;
-  font-size: 17px;
-  font-weight: bold;
-  margin-top: 15px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #0786bd;
-}
-
-.secondary {
-  background: #29394b;
-}
-
-.status {
-  color: #5bd6a0;
-  margin-top: 15px;
-  text-align: center;
-  font-size: 13px;
-}
-
-footer {
-  text-align: center;
-  color: #8193a6;
-  padding: 25px;
-  font-size: 12px;
-}
+footer{text-align:center;color:#71839e;padding:25px;font-size:12px}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">💎 DIAMOND</div>
-  <span>JAVA LAUNCHER</span>
+ <div class="logo">💎 Diamond Launcher</div>
+ <div class="status">● ONLINE</div>
 </header>
 
 <div class="container">
 
-  <div class="hero">
-    <h1>Diamond Launcher</h1>
-    <p>Your Minecraft Java experience starts here.</p>
-  </div>
+ <section class="hero">
+  <h1>DIAMOND LAUNCHER</h1>
+  <p>Your Minecraft Java Launcher Dashboard</p>
+  <p>Fast • Modern • Powerful</p>
+ </section>
 
-  <div class="card">
-    <h2>🎮 Select Minecraft Version</h2>
+ <section class="card">
+  <h2>👤 Player Profile</h2>
+  <label>Player Username</label>
+  <input id="username" placeholder="Enter your username" maxlength="16">
+ </section>
 
-    <select id="version">
-      <option value="1.21.4">Minecraft 1.21.4</option>
-      <option value="1.21.1">Minecraft 1.21.1</option>
-      <option value="1.20.4">Minecraft 1.20.4</option>
-      <option value="1.20.1">Minecraft 1.20.1</option>
-      <option value="1.19.4">Minecraft 1.19.4</option>
-      <option value="1.18.2">Minecraft 1.18.2</option>
-      <option value="1.16.5">Minecraft 1.16.5</option>
-    </select>
+ <section class="card">
+  <h2>🎮 Game Configuration</h2>
+  <label>Minecraft Version</label>
+  <select id="version">
+   <option>1.21.11</option>
+   <option>1.21.10</option>
+   <option>1.21.8</option>
+   <option>1.20.4</option>
+   <option>1.20.1</option>
+   <option>1.19.4</option>
+   <option>1.18.2</option>
+   <option>1.16.5</option>
+  </select>
 
-    <button onclick="launch()">▶ PLAY</button>
+  <label>Memory (RAM)</label>
+  <select id="ram">
+   <option>512 MB</option>
+   <option>1 GB</option>
+   <option>2 GB</option>
+   <option>3 GB</option>
+  </select>
 
-    <p class="status" id="status">Launcher UI Ready</p>
-  </div>
+  <button class="launch" onclick="launchGame()">
+   ▶ LAUNCH GAME
+  </button>
+  <p id="message" class="info" style="margin-top:15px"></p>
+ </section>
 
-  <div class="card">
-    <h2>⚙️ Settings</h2>
-    <p>RAM Allocation</p>
-    <select id="ram">
-      <option>1024 MB</option>
-      <option>2048 MB</option>
-      <option>3072 MB</option>
-      <option>4096 MB</option>
-    </select>
+ <section class="card">
+  <h2>✨ Launcher Features</h2>
+  <div class="feature">🎮 Minecraft Java Edition interface</div>
+  <div class="feature">📦 Version selection</div>
+  <div class="feature">👤 Player profile</div>
+  <div class="feature">⚙️ Performance settings</div>
+  <div class="feature">🛡️ Modern launcher dashboard</div>
+ </section>
 
-    <button class="secondary" onclick="saveSettings()">
-      Save Settings
-    </button>
-  </div>
-
-  <div class="card">
-    <h2>👤 Account</h2>
-    <p>Account integration coming soon.</p>
-    <button class="secondary" onclick="alert('Microsoft login integration is not configured yet.')">
-      Microsoft Login
-    </button>
-  </div>
-
-  <div class="card">
-    <h2>📥 Downloads</h2>
-    <p>Launcher components and version management.</p>
-    <button class="secondary" onclick="alert('Download system is coming soon.')">
-      Download Manager
-    </button>
-  </div>
+ <section class="card">
+  <h2>💎 About Diamond Launcher</h2>
+  <p class="info">
+   Developed by DiamondHost.<br>
+   A modern launcher project for Android.
+  </p>
+ </section>
 
 </div>
 
 <footer>
-  Diamond Launcher © 2026<br>
-  Made with 💎 by DiamondHost
+ © 2026 Diamond Launcher | DiamondHost
 </footer>
 
 <script>
-function launch() {
-  const version = document.getElementById("version").value;
+function launchGame(){
+ const name=document.getElementById("username").value.trim();
+ const version=document.getElementById("version").value;
+ const message=document.getElementById("message");
 
-  document.getElementById("status").innerText =
-    "Selected Minecraft " + version +
-    " — Native launcher engine not connected yet.";
-}
+ if(!name){
+  message.textContent="Please enter your username first.";
+  return;
+ }
 
-function saveSettings() {
-  const ram = document.getElementById("ram").value;
-
-  document.getElementById("status").innerText =
-    "RAM preference selected: " + ram;
+ message.textContent=
+ "Dashboard ready for "+name+". Selected version: "+version+
+ ". Actual Minecraft launching requires the Android launcher engine.";
 }
 </script>
 
 </body>
 </html>
+￼Enter
